@@ -216,10 +216,6 @@ The notebook generates `customer_churn.db` and `exported_churn_data.csv` during 
 
 **Potential next steps:** Further segmentation, additional business questions, dashboard development, and validation on a larger dataset.
 
-## Author
-
-**Mehak**
-
 ---
 
 If you find this project useful, feel free to explore the notebook and its analysis.
